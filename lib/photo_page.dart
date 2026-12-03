@@ -18,6 +18,7 @@ class _PhotoPageState extends State<PhotoPage> {
   final List<String> _localPhotos = [
     'assets/images/photo1.jpg',
     'assets/images/photo2.jpg',
+    'assets/images/photo3.jpg',
   ];
 
   Future<void> _fetchPhoto() async {
